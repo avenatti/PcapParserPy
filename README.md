@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="img/pcap-banner.png" width="800" alt="PcapParser.py banner">
+</p>
+
 # PcapParserPy
 
 Offline network traffic analysis and defensive scan evidence detection. Originally created by Bernard Avenatti in 2019; modernized in version 2.0.0.
@@ -28,6 +32,10 @@ print(report['tcp_outcomes'])
 ## How it works
 
 The reader streams classic PCAP records, decodes TCP/UDP headers, correlates TCP handshakes using both endpoint addresses and ports plus sequence checks, and aggregates distinct destination ports by source, destination and evidence type. No packets are transmitted. No application payload is exported.
+
+<p align="center">
+  <img src="img/howitworks.png" width="600" alt="Pcap Parser Explainer">
+</p>
 
 | Evidence | Meaning |
 |---|---|
